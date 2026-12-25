@@ -36,8 +36,8 @@ button.primary, button[aria-pressed="true"] { background: var(--fg); border-colo
 .home { min-height: 100dvh; display: flex; flex-direction: column; }
 .home > .crumb { padding: clamp(24px, 6vh, 56px) clamp(16px, 9vw, 130px) 8px; }
 .home > h1 { padding: 0 clamp(16px, 9vw, 130px) clamp(20px, 4vh, 36px); }
-/* --band shares the window height between the six folders; 625px is everything else on the page. */
-.stack { --tab: 42px; --band: clamp(26px, (100dvh - 625px) / 6, 200px); list-style: none; padding: 0; width: min(1100px, 100% - 32px); margin: 0 auto; flex: 1; display: flex; flex-direction: column; }
+/* --band shares the window height between the six folders; 669px is everything else on the page. */
+.stack { --tab: 42px; --band: clamp(26px, (100dvh - 669px) / 6, 200px); list-style: none; padding: 0; width: min(1100px, 100% - 32px); margin: 0 auto; flex: 1; display: flex; flex-direction: column; }
 .folder { position: relative; padding-top: var(--tab); cursor: pointer; color: var(--ink); }
 .folder + .folder { margin-top: calc(var(--tab) * -1); }
 .folder:last-child { flex: 1; display: flex; flex-direction: column; }
@@ -74,6 +74,8 @@ dialog.all { width: min(560px, 100% - 32px); }
 .tray-all li { display: flex; align-items: center; border-top: 1px solid #1a1a1a26; }
 .tray-all li.active { background: #fff; box-shadow: inset 4px 0 var(--yellow); }
 .tray-all .name { display: block; white-space: normal; overflow-wrap: anywhere; }
+.notice { display: block; max-width: 92ch; margin-top: 8px; color: var(--fg); }
+.notice b { font-weight: 400; color: var(--yellow); }
 .tray-note { color: var(--dim); padding: 10px clamp(16px, 9vw, 130px) clamp(20px, 4vh, 40px); }
 
 /* Workspace: the folder swings up and settles */

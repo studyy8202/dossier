@@ -50,7 +50,8 @@ export function home() {
     h("p.crumb", {}, "Six tools"),
     h("h1", {}, "What needs doing?"),
     bar.el,
-    h("p.mono.tray-note", {}, "Open PDFs wait here for any tool. Closing or reloading the app clears them."),
+    h("p.mono.tray-note", {}, "Open PDFs wait here for any tool. Closing or reloading the app clears them.",
+      h("span.notice", {}, h("b", {}, "Use at your own risk."), " Provided as is, with no warranty and no security review. Get your company's approval before using work files, and check redacted files before sharing.")),
     stack);
   acceptDrops(el, bar.add);
   return el;
